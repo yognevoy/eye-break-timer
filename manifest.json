@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Eye Break Timer (20-20-20)",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Reminds you every 20 minutes to look 20 feet away for 20 seconds",
   "homepage_url": "https://github.com/yognevoy/eye-break-timer",
 
