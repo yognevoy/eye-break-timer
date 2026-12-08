@@ -1,0 +1,45 @@
+body {
+  font-family: system-ui, sans-serif;
+  width: 220px;
+  padding: 16px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 4px;
+  color: #333;
+}
+
+#status {
+  font-size: 13px;
+  color: #444;
+  margin: 0 0 12px;
+}
+
+#countdown {
+  font-weight: 600;
+  color: #111;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #2e86de;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #246fb8;
+}
+
+#hint {
+  font-size: 11px;
+  color: #777;
+  margin: 12px 0 0;
+}

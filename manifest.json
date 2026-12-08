@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "Eye Break Timer (20-20-20)",
+  "version": "0.1.0",
+  "description": "Reminds you every 20 minutes to look 20 feet away for 20 seconds",
+  "homepage_url": "https://github.com/yognevoy/eye-break-timer",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "eyebreaktimer@gmail.com",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage"
+  ],
+
+  "background": {
+    "scripts": ["background.js"]
+  },
+
+  "action": {
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    },
+    "default_title": "Eye Break Timer",
+    "default_popup": "popup/popup.html",
+    "theme_icons": [
+      {
+        "light": "icons/icon-light-48.png",
+        "dark": "icons/icon-48.png",
+        "size": 48
+      },
+      {
+        "light": "icons/icon-light-96.png",
+        "dark": "icons/icon-96.png",
+        "size": 96
+      }
+    ]
+  }
+}
